@@ -1,7 +1,7 @@
 package proxy
 
 import (
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 )
 
 // resolveProvider returns the provider name for the given chat/completion model.

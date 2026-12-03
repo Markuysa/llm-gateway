@@ -8,7 +8,7 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 )
 
 func newTestProvider(srv *httptest.Server) *Provider {

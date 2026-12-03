@@ -161,7 +161,7 @@ func TestCORS_WildcardExplicit(t *testing.T) {
 }
 
 func TestCORS_SpecificOrigins(t *testing.T) {
-	origins := []string{"https://app.nulpoint.com", "https://dashboard.nulpoint.com"}
+	origins := []string{"https://app.example.com", "https://dashboard.example.com"}
 	handler := corsHandler(origins)(func(ctx *fasthttp.RequestCtx) {
 		ctx.SetStatusCode(fasthttp.StatusOK)
 	})
@@ -171,7 +171,7 @@ func TestCORS_SpecificOrigins(t *testing.T) {
 	handler(ctx)
 
 	got := string(ctx.Response.Header.Peek("Access-Control-Allow-Origin"))
-	expected := "https://app.nulpoint.com, https://dashboard.nulpoint.com"
+	expected := "https://app.example.com, https://dashboard.example.com"
 	if got != expected {
 		t.Errorf("expected %q, got %q", expected, got)
 	}

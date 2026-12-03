@@ -25,12 +25,12 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/nulpointcorp/llm-gateway/internal/cache"
-	"github.com/nulpointcorp/llm-gateway/internal/logger"
-	"github.com/nulpointcorp/llm-gateway/internal/metrics"
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
-	"github.com/nulpointcorp/llm-gateway/internal/ratelimit"
-	"github.com/nulpointcorp/llm-gateway/pkg/apierr"
+	"github.com/Markuysa/llm-gateway/internal/cache"
+	"github.com/Markuysa/llm-gateway/internal/logger"
+	"github.com/Markuysa/llm-gateway/internal/metrics"
+	"github.com/Markuysa/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/ratelimit"
+	"github.com/Markuysa/llm-gateway/pkg/apierr"
 	"github.com/valyala/fasthttp"
 )
 

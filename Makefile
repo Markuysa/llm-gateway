@@ -1,6 +1,6 @@
 BINARY   := gateway
 BUILD_DIR := bin
-MODULE   := github.com/nulpoint/gateway
+MODULE   := github.com/Markuysa/llm-gateway
 VERSION  := $(shell git describe --tags --always --dirty 2>/dev/null || echo "dev")
 LDFLAGS  := -s -w -X main.version=$(VERSION)
 
@@ -41,7 +41,7 @@ bench:                ## Run proxy latency benchmark (30s)
 ## ── Docker ───────────────────────────────────────────────────────────────────
 
 docker-build:         ## Build the Docker image
-	docker build -t nulpoint/gateway:$(VERSION) .
+	docker build -t llm-gateway:$(VERSION) .
 
 docker-up:            ## Start with in-memory cache (no Redis)
 	docker compose up -d

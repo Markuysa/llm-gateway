@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"strings"
 
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 	openaiSDK "github.com/openai/openai-go/v3"
 	"github.com/openai/openai-go/v3/option"
 )

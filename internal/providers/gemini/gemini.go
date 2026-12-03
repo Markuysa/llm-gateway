@@ -11,7 +11,7 @@ import (
 
 	"google.golang.org/genai"
 
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 )
 
 const (

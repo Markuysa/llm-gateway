@@ -6,7 +6,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 )
 
 func TestBuildCandidateList_PrimaryFirst(t *testing.T) {

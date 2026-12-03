@@ -1,4 +1,4 @@
-module github.com/nulpointcorp/llm-gateway
+module github.com/Markuysa/llm-gateway
 
 go 1.24.1
 

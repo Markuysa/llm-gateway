@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 	"github.com/valyala/fasthttp"
 )
 

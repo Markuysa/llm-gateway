@@ -1,4 +1,4 @@
-## nulpoint Gateway — Docker Compose
+## LLM Gateway — Docker Compose
 ##
 ## PROFILES
 ##   (default)  gateway with in-memory cache — no Redis required

@@ -1,4 +1,4 @@
-// Command gateway is the nulpoint LLM proxy server.
+// Command gateway is the LLM Gateway proxy server.
 //
 // It reads configuration from environment variables (or config.example.yaml) and
 // starts an OpenAI-compatible HTTP proxy on the configured port.
@@ -18,8 +18,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/nulpointcorp/llm-gateway/internal/app"
-	"github.com/nulpointcorp/llm-gateway/internal/config"
+	"github.com/Markuysa/llm-gateway/internal/app"
+	"github.com/Markuysa/llm-gateway/internal/config"
 )
 
 // version is overridden at build time via -ldflags="-X main.version=x.y.z".

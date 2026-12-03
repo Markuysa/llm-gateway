@@ -22,7 +22,7 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 )
 
 const providerName = "azure"

@@ -4,7 +4,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 )
 
 // cbState represents the operational state of a per-provider circuit breaker.

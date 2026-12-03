@@ -1,4 +1,4 @@
-## nulpoint Gateway — Mock Provider Stack
+## LLM Gateway — Mock Provider Stack
 ##
 ## Starts the LLM gateway pre-wired to local mock providers.
 ## No real API keys needed — any token value is accepted.

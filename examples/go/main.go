@@ -1,4 +1,4 @@
-// nulpoint Gateway — Go examples
+// LLM Gateway — Go examples
 //
 // Prerequisites:
 //

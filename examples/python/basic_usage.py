@@ -1,5 +1,5 @@
 """
-nulpoint Gateway — Python examples
+LLM Gateway — Python examples
 ====================================
 
 Prerequisites:

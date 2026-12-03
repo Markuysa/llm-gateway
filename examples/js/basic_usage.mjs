@@ -1,5 +1,5 @@
 /**
- * nulpoint Gateway — JavaScript / Node.js examples
+ * LLM Gateway — JavaScript / Node.js examples
  * ===================================================
  *
  * Prerequisites:

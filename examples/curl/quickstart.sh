@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# nulpoint Gateway — curl examples
+# LLM Gateway — curl examples
 #
 # Prerequisites:
 #   1. Gateway running locally:  make run

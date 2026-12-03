@@ -5,8 +5,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/nulpointcorp/llm-gateway/internal/metrics"
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	"github.com/Markuysa/llm-gateway/internal/metrics"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 )
 
 const healthProbeInterval = 30 * time.Second

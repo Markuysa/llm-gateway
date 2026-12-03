@@ -5,10 +5,10 @@ import (
 	"fmt"
 	"log/slog"
 
-	npCache "github.com/nulpointcorp/llm-gateway/internal/cache"
-	"github.com/nulpointcorp/llm-gateway/internal/metrics"
-	"github.com/nulpointcorp/llm-gateway/internal/proxy"
-	"github.com/nulpointcorp/llm-gateway/internal/ratelimit"
+	npCache "github.com/Markuysa/llm-gateway/internal/cache"
+	"github.com/Markuysa/llm-gateway/internal/metrics"
+	"github.com/Markuysa/llm-gateway/internal/proxy"
+	"github.com/Markuysa/llm-gateway/internal/ratelimit"
 )
 
 // initInfra establishes optional external connections.

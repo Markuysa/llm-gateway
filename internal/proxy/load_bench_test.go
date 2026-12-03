@@ -31,8 +31,8 @@ import (
 	"testing"
 	"time"
 
-	npCache "github.com/nulpointcorp/llm-gateway/internal/cache"
-	"github.com/nulpointcorp/llm-gateway/internal/providers"
+	npCache "github.com/Markuysa/llm-gateway/internal/cache"
+	"github.com/Markuysa/llm-gateway/internal/providers"
 	"github.com/valyala/fasthttp"
 	"github.com/valyala/fasthttp/fasthttputil"
 )

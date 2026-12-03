@@ -1,11 +1,11 @@
-# nulpoint LLM-Gateway
+# LLM Gateway
 
 **OpenAI-compatible LLM proxy with < 2 ms overhead, automatic failover, and response caching.**
 
 Point any OpenAI SDK at `http://localhost:8080` and gain multi-provider routing, a circuit breaker, exact-match caching, and Prometheus metrics — without touching your application code.
 
 ```
-Your App  →  nulpoint Gateway  →  OpenAI / Anthropic / Gemini / Mistral
+Your App  →  LLM Gateway  →  OpenAI / Anthropic / Gemini / Mistral
               (< 2 ms overhead)      automatic failover, cache, rate limit
 ```
 
@@ -32,8 +32,8 @@ Your App  →  nulpoint Gateway  →  OpenAI / Anthropic / Gemini / Mistral
 
 ```bash
 # 1. Clone
-git clone https://github.com/nulpoint/gateway.git
-cd gateway
+git clone https://github.com/Markuysa/llm-gateway.git
+cd llm-gateway
 
 # 2. Set at least one provider key
 export OPENAI_API_KEY=sk-...
